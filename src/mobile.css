@@ -1,0 +1,513 @@
+@media (max-width: 1050px) {
+  .desk {
+    grid-template-columns: 205px minmax(0, 1fr);
+  }
+  .evidence {
+    display: none;
+  }
+  .evidence.show {
+    display: flex;
+    position: fixed;
+    z-index: 25;
+    inset: 0 0 0 auto;
+    width: min(340px, 88vw);
+    padding: 0 22px;
+    box-shadow: -30px 0 60px #0005;
+  }
+  .drawerToggle {
+    display: inline-flex;
+    gap: 6px;
+    color: var(--gold);
+    margin-left: auto;
+    font-size: 14px;
+  }
+  .shade {
+    display: block;
+    z-index: 20;
+  }
+  .top nav {
+    gap: 4px;
+  }
+  .top nav button {
+    padding: 0 8px;
+  }
+  .tools {
+    gap: 5px;
+  }
+}
+@media (max-height: 765px) and (min-width: 741px) {
+  .workspace {
+    --header: 60px;
+  }
+  .railTitle {
+    padding: 18px 0;
+  }
+  .railFoot {
+    padding: 14px 0;
+  }
+  .person {
+    padding: 8px;
+  }
+  .person .portrait {
+    width: 45px;
+  }
+  .bio {
+    padding: 17px 0;
+  }
+  .bio .portrait {
+    width: 74px;
+  }
+  .composer {
+    padding: 12px 14px 9px;
+  }
+  .log {
+    padding-top: 15px;
+  }
+  .inputArea {
+    padding-top: 6px;
+    padding-bottom: 15px;
+  }
+  .nudge {
+    bottom: 192px;
+  }
+}
+@media (max-width: 870px) {
+  .top .brand {
+    font-size: 13px;
+    gap: 7px;
+  }
+  .top nav button {
+    font-size: 14px;
+  }
+  .top nav svg,
+  .tools span {
+    display: none;
+  }
+  .tools button:nth-child(2) {
+    border: 0;
+    padding: 0;
+  }
+  .lead p {
+    gap: 10px;
+  }
+  .cover main {
+    max-width: 72vw;
+  }
+  .cover:before {
+    background-position: 60% center;
+  }
+  .cover:after {
+    background:
+      linear-gradient(90deg, #04080ff2 0%, #020914b0 44%, #02091420 100%),
+      linear-gradient(0deg, #030711ad, transparent 40%);
+  }
+  .voteGrid,
+  .two,
+  .replayGrid {
+    grid-template-columns: 1fr;
+  }
+  .recap {
+    position: static;
+  }
+}
+@media (max-width: 740px) {
+  :root {
+    font-size: 14px;
+  }
+  .cover:before {
+    inset: 0 0 auto;
+    height: 52%;
+    background-position: 82% 50%;
+  }
+  .cover:after {
+    background: linear-gradient(
+      0deg,
+      #070b10 0%,
+      #070b10 48%,
+      #070b10d9 56%,
+      transparent 76%,
+      #02060cd4 100%
+    );
+  }
+  .cover header {
+    padding: 23px 0;
+    gap: 9px;
+  }
+  .cover header span {
+    font-size: 11px;
+    letter-spacing: 0;
+  }
+  .brand {
+    font-size: 13px;
+    gap: 8px;
+    letter-spacing: 0.14em;
+  }
+  .brand img {
+    width: 27px;
+    height: 27px;
+  }
+  .cover main {
+    margin: clamp(170px, 30dvh, 340px) 6vw 5vh;
+    max-width: none;
+  }
+  .fileNum {
+    font-size: 11px;
+    gap: 9px;
+  }
+  .fileNum i {
+    width: 26px;
+  }
+  .cover h1 {
+    font-size: clamp(45px, 13.3vw, 77px);
+    margin: 13px 0 24px;
+  }
+  .lead,
+  .tease {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+  .lead p {
+    gap: 12px;
+  }
+  .tease {
+    margin: 14px 0 22px;
+  }
+  .cover .goldBtn,
+  .cover .lineBtn {
+    font-size: 15px;
+    padding: 12px 18px;
+    gap: 14px;
+  }
+  .cover footer {
+    margin-bottom: 26px;
+    gap: 14px;
+    font-size: 11px;
+    letter-spacing: 0;
+  }
+  .faces .portrait {
+    width: 31px;
+  }
+  .caption {
+    display: none;
+  }
+  .workspace {
+    --header: 95px;
+  }
+  .top {
+    flex-wrap: wrap;
+    gap: 0;
+    padding: 0 15px;
+  }
+  .top .brand,
+  .tools {
+    height: 49px;
+  }
+  .tools button {
+    min-width: 32px;
+  }
+  .top nav {
+    order: 3;
+    width: 100%;
+    height: 45px;
+    justify-content: space-around;
+  }
+  .top nav button {
+    font-size: 14px;
+    padding: 0 4px;
+  }
+  .top nav button[aria-current]:after {
+    inset: auto 1px 0;
+  }
+  .desk {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+  .roster {
+    padding: 0;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .roster .railTitle,
+  .roster .railFoot,
+  .person small,
+  .person em,
+  .person > svg {
+    display: none;
+  }
+  .people {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 2px;
+    padding: 8px;
+  }
+  .person {
+    flex-direction: column;
+    gap: 3px;
+    padding: 4px 0 3px;
+  }
+  .person .portrait {
+    width: clamp(33px, 10.6vw, 52px);
+  }
+  .person b {
+    font-size: 12px;
+    letter-spacing: 0;
+  }
+  .interview {
+    --pad: 17px;
+  }
+  .bio {
+    gap: 10px;
+    padding: 13px 0;
+  }
+  .bio .faceFrame,
+  .bio .kicker {
+    display: none;
+  }
+  .bio h2 {
+    font-size: 21px;
+    margin: 0 0 3px;
+  }
+  .bio h2 small {
+    margin-left: 10px;
+    font-size: 13px;
+  }
+  .bio p {
+    font-size: 12px;
+  }
+  .bio .drawerToggle {
+    font-size: 13px;
+    padding: 7px 10px;
+    border: 1px solid #79603e;
+    border-radius: 6px;
+  }
+  .log {
+    padding: 13px var(--pad);
+  }
+  .opener {
+    gap: 8px;
+    padding: 3px 0 13px;
+  }
+  .opener svg {
+    width: 15px;
+  }
+  .opener p {
+    font-size: 18px;
+  }
+  .turn {
+    margin-bottom: 16px;
+  }
+  .byline {
+    gap: 7px;
+  }
+  .byline span {
+    font-size: 11px;
+    letter-spacing: 0;
+  }
+  .query {
+    font-size: 14px;
+    margin-bottom: 12px;
+    padding: 9px 12px;
+  }
+  .answer {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+  .found {
+    padding: 9px 11px;
+    gap: 7px;
+    font-size: 12px;
+  }
+  .inputArea {
+    padding: 7px var(--pad) max(12px, env(safe-area-inset-bottom));
+  }
+  .suggest,
+  .slips {
+    flex-wrap: nowrap;
+    overflow: auto;
+    margin-bottom: 7px;
+    gap: 6px;
+  }
+  .suggest button,
+  .slips button {
+    flex: none;
+    padding: 6px 8px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+  .composer {
+    padding: 10px 12px;
+  }
+  .composer textarea {
+    line-height: 1.45;
+  }
+  .composeTools {
+    margin-top: 3px;
+  }
+  .composeTools > span {
+    visibility: hidden;
+  }
+  .send {
+    width: 34px;
+    height: 34px;
+  }
+  .nudge {
+    bottom: 180px;
+    font-size: 13px;
+  }
+  .pageBody {
+    width: 100%;
+    padding: 25px 16px 55px;
+  }
+  h2 {
+    font-size: 26px;
+  }
+  .boardHead {
+    align-items: start;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .boardHead > span {
+    font-size: 12px;
+  }
+  .mapGrid {
+    padding: 16px 10px;
+    gap: 13px;
+  }
+  .mapRow {
+    grid-template-columns: minmax(0, 0.86fr) 14px minmax(0, 1.24fr) 14px minmax(0, 0.8fr);
+  }
+  .parents,
+  .parents button,
+  .paperCard small,
+  .mapGrid .who {
+    font-size: 11px;
+    overflow-wrap: anywhere;
+    line-height: 1.55;
+  }
+  .parents button {
+    padding: 5px 6px;
+  }
+  .paperCard {
+    padding: 8px;
+    display: block;
+  }
+  .paperCard svg {
+    display: none;
+  }
+  .paperCard b {
+    font-size: 12px;
+    display: block;
+  }
+  .mapGrid .who {
+    flex-direction: column;
+    padding: 6px 7px;
+    gap: 3px;
+  }
+  .mapGrid .portrait {
+    width: 32px;
+  }
+  .mapGrid .quiet {
+    font-size: 12px;
+  }
+  .eventRail button {
+    width: 47%;
+    font-size: 12px;
+  }
+  .voteGrid,
+  .two,
+  .replayGrid {
+    gap: 15px;
+  }
+  .compareCard .quote {
+    font-size: 18px;
+    padding: 14px;
+  }
+  .ballots label {
+    font-size: 12px;
+    gap: 9px;
+  }
+  .ballots label input {
+    width: 78px;
+  }
+  .ballots .portrait {
+    width: 35px;
+  }
+  .submitCase .actionRow {
+    gap: 10px;
+  }
+  .goldBtn,
+  .lineBtn {
+    padding: 10px 13px;
+    gap: 7px;
+  }
+  .submitCase > label {
+    grid-template-columns: 60px minmax(0, 1fr);
+  }
+  .reel {
+    padding: 9px;
+  }
+  .reel button {
+    padding: 11px 8px;
+    gap: 6px;
+  }
+  .reel time {
+    min-width: 62px;
+    font-size: 12px;
+  }
+  .reel span small {
+    font-size: 12px;
+  }
+  .modal {
+    padding: 23px 18px;
+  }
+  .overlay {
+    padding: 14px;
+  }
+  .modal h2 {
+    font-size: 23px;
+    margin: 12px 0 16px;
+  }
+  .modal .kicker {
+    padding-right: 28px;
+    font-size: 11px;
+  }
+  .x {
+    right: 9px;
+    top: 13px;
+  }
+  .still span,
+  .still small {
+    font-size: 10px;
+    padding: 4px 6px;
+  }
+  .bubble {
+    padding: 11px 13px;
+  }
+  .bubble.error {
+    gap: 8px;
+  }
+  .bubble.error span {
+    width: 100%;
+  }
+}
+@media (max-height: 650px) and (max-width: 740px) {
+  .people {
+    padding: 3px 6px;
+  }
+  .person .portrait {
+    width: 27px;
+  }
+  .bio {
+    padding: 8px 0;
+  }
+  .bio p,
+  .suggest {
+    display: none;
+  }
+  .composer textarea {
+    height: 30px;
+  }
+  .nudge {
+    bottom: 120px;
+  }
+}
